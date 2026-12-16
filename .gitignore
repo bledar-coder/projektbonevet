@@ -1,0 +1,9 @@
+node_modules/
+dist/
+*.log
+.env
+backend/server/marketplace.db
+backend/server/marketplace.db-shm
+backend/server/marketplace.db-wal
+backend/server/uploads/*
+!backend/server/uploads/.gitkeep
